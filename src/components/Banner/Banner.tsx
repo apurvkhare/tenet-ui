@@ -14,7 +14,7 @@ const DEFAULT_ICON: Record<BannerVariant, string> = {
 /**
  * Tenet banner — an inline, contextual message tied to the content it sits near (form error,
  * page-level notice). Colors come from the semantic tint tokens. For transient, floating messages
- * use a toast instead; for a status word on a row, use `Label`.
+ * use a toast instead; for a status word on a row, use `Tag`.
  */
 export const Banner = forwardRef<HTMLDivElement, BannerProps>(function Banner(
   { variant = 'info', title, icon, hideIcon = false, onDismiss, className, children, ...rest },
