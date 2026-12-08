@@ -6,8 +6,8 @@ const cx = (...parts: Array<string | false | undefined>): string => parts.filter
 
 /**
  * Tenet badge — a small count or status dot, typically anchored to an icon or nav item. Use it for
- * quantities ("3 unread") or presence dots. For a labelled status word (passing/failing) use
- * `Label` instead.
+ * quantities ("3 unread") or presence dots. For a labelled status word (passing, Published) use
+ * `Tag` with a status `variant` instead.
  */
 export const Badge = forwardRef<HTMLSpanElement, BadgeProps>(function Badge(
   { variant = 'default', count, max = 99, dot = false, className, children, ...rest },
